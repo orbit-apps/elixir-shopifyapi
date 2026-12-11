@@ -54,7 +54,7 @@ defmodule ShopifyAPI.GraphQL do
   end
 
   @doc """
-  Returns rate limit info back from succesful responses.
+  Returns rate limit info back from successful responses.
   """
   def rate_limit_details({:ok, %Response{metadata: metadata}}) do
     actual_cost =
